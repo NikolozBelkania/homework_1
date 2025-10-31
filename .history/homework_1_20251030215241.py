@@ -1,0 +1,29 @@
+
+name = "Nikoloz"
+age = 20                
+has_coded_before = True 
+
+
+
+print("Name:", name)
+print("Age:", age)
+print("Have you coded before?:", has_coded_before)
+
+print(5 == 5) #True
+print(10 > 3) #True
+print(4 < 1) #False
+print(7 != 2) #True
+print(3 >= 3) #True
+
+nam1 = 5
+nam2 = 10
+
+print(nam1 + nam2) #15
+print(nam2 - nam1) #5   
+print(nam1 * nam2) #50
+print(nam2 / nam1) #2.0
+print(nam2 // nam1) #2
+print(nam2 % nam1) #0
+print(nam1 ** 2) #25
+nam1 += 3  # nam1 = nam1 + 3
+print(nam1) #8
